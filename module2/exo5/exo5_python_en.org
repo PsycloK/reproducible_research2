@@ -135,7 +135,7 @@ data["Intercept"]=1
 
 
 # logit_model=sm.Logit(data["Frequency"],data[["Intercept","Temperature"]]).fit() 
-logmodel=sm.GLM(data['Frequency'], data[['Intercept','Temperature']], family=sm.families.Binomial(sm.families.links.logit)).fit()
+logmodel=sm.GLM(data['Frequency'], data[['Intercept','Temperature']], family=sm.families.Binomial(sm.families.links.logit())).fit()
 
 logmodel.summary()
 #+end_src
