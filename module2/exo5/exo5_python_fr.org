@@ -206,7 +206,7 @@ Cette probabilité est donc d'environ $p=0.065$, sachant qu'il existe
 un joint primaire un joint secondaire sur chacune des trois parties du
 lançeur, la probabilité de défaillance des deux joints d'un lançeur
 est de $p^2 \approx 0.00425$. La probabilité de défaillance d'un des
-lançeur est donc de $1-(1-p^2)^3 \approx 1.2%$.  Ça serait vraiment
+lançeur est donc de $1-(1-p^2)^3 \approx 1.2\%$.  Ça serait vraiment
 pas de chance... Tout est sous contrôle, le décollage peut donc avoir
 lieu demain comme prévu.
 
