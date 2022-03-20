@@ -36,6 +36,7 @@ We start by loading this data:
 #+begin_src python :results value :session *python* :exports both
 import numpy as np
 import pandas as pd
+pd.set_option('display.max_columns', None)
 data = pd.read_csv("shuttle.csv")
 data
 #+end_src
